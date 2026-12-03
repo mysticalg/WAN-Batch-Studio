@@ -9,3 +9,5 @@ Installed user data: %LOCALAPPDATA%\WANBatchStudio
 Original source images and generated segment videos are preserved. New frame PNGs go in outputs/frames; final joined clips go in outputs/joined.
 
 Read README.md for setup, recovery, colour-matching limits, and source build instructions.
+
+Buy me a coffee: https://buymeacoffee.com/dhooksterm
