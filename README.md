@@ -59,3 +59,5 @@ Tests use synthetic media and fake ComfyUI transport. They cover chaining, local
 MIT for WAN Batch Studio. Bundled dependencies retain their own licenses; notices are installed under `third-party/`. FFmpeg, ComfyUI and model weights are separate projects with separate licenses.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
