@@ -11,3 +11,5 @@ Original source images and generated segment videos are preserved. New frame PNG
 Read README.md for setup, recovery, colour-matching limits, and source build instructions.
 
 Buy me a coffee: https://buymeacoffee.com/dhooksterm
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
